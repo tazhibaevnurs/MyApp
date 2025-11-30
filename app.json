@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Freelancer Manager",
+    "slug": "freelancer-project-manager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    }
+  }
+}
